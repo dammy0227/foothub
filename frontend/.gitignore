@@ -1,0 +1,48 @@
+# Flutter/Dart specific
+.dart_tool/
+.packages
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.log
+*.swp
+*.swo
+*~
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.android/
+.ios/
+
+# macOS
+.DS_Store
+
+# Android
+local.properties
+*.keystore
+*.jks
+key.properties
+app/release/
+
+# iOS
+Podfile.lock
+Pods/
+DerivedData/
+*.xcworkspace
+xcuserdata/
+.swiftpm/
+
+# Testing
+coverage/
+test/.test_cache
+
+# Project specific
+.env
+.env.local
+.env.production
+*.env
